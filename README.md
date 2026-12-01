@@ -89,7 +89,6 @@ Estoy abierto a proyectos freelance, part-time o posiciones junior donde pueda s
 <br/>
 
 **Actividad reciente**
-
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hearty22&theme=tokyo-night&hide_border=true&area=true&custom_title=Actividad%20reciente" width="95%" />
+  <img src="https://raw.githubusercontent.com/hearty22/hearty22/output/github-snake.svg" alt="Snake animation" />
 </div>
