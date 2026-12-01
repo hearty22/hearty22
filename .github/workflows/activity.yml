@@ -1,0 +1,28 @@
+name: Generate Activity Graph
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Se actualiza una vez al día
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generate contribution chart
+        uses: dturovskiy/deus-commit-chart@v1
+        with:
+          username: ${{ github.repository_owner }}
+          token: ${{ github.token }}
+          default-days: '30'
+          ranges: '30,90,365'
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist # Asegúrate de que esta sea la carpeta de salida de la Action
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
