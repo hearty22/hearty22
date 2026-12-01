@@ -70,13 +70,14 @@ Estoy abierto a proyectos freelance, part-time o posiciones junior donde pueda s
 
 ## Estadísticas
 
+## Estadísticas
+
 **Resumen general**
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hearty22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hearty22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="40%" />
+<img src="https://github-stats-extended.vercel.app/api?username=hearty22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hearty22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="40%" />
 </div>
-
 <br/>
 
 **Racha de contribuciones**
