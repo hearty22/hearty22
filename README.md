@@ -2,93 +2,89 @@
 
 # Facundo Escalante
 
-Desarrollador de Software · Formosa, Argentina
+**Desarrollador full-stack en formación.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:escalantefacundot4c@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
+Formosa, Argentina · Abierto a roles junior, part-time o freelance
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
+[![Email](https://img.shields.io/badge/Email-escalantefacundot4c@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:escalantefacundot4c@gmail.com)
 
 </div>
-
-<br/>
 
 ## Sobre mí
 
-Técnico en Desarrollo de Software (egresado, [Tecnicatura Superior]). Me interesa particularmente el desarrollo backend: construir APIs, entender cómo se estructuran los sistemas y por qué se toman ciertas decisiones de diseño. Últimamente estoy explorando aplicaciones con LLMs, RAG y bases de datos vectoriales.
+Soy estudiante avanzado de la Tecnicatura Superior en Desarrollo de Software. Construyo aplicaciones full-stack con **TypeScript, React y Node.js**, y también trabajo con **Python/FastAPI** cuando el problema lo pide. Hoy pongo el foco en **mantenibilidad y entrega**: tests, contenedores, pipelines y documentación para que otra persona pueda entender y operar el sistema.
 
-Estoy abierto a proyectos freelance, part-time o posiciones junior donde pueda seguir formándome mientras aporto trabajo real.
+Busco mi primer rol como desarrollador full-stack, en un equipo donde se haga code review y se despliegue seguido. Me interesa especialmente el cruce entre **desarrollo, DevOps y seguridad**.
 
-<br/>
+## Proyectos destacados
 
-## Tecnologías
+### [TechSupportSA](https://github.com/caramelin-n/TechSupportSA_agent) · mesa de ayuda con agente LLM
+API + SPA para gestionar tickets, con autenticación JWT, máquina de estados y un agente que ejecuta acciones con confirmación humana.
+- Más de 130 tests automatizados y migraciones Alembic versionadas.
+- Agente con tool-calling, memoria en PostgreSQL y confirmación obligatoria para acciones que modifican datos.
+- Docker Compose para desarrollo y producción, con nginx y healthchecks.
 
-**Backend**
+**Stack:** FastAPI · React · PostgreSQL · LangChain · Docker
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+### [HiraraMonitor](https://github.com/hearty22/HiraraMonitor) · monitor de sistema nativo en Rust
+Aplicación de escritorio para Linux con CPU, memoria, discos, red, procesos y sensores en tiempo real.
+- Hilo de muestreo separado de la UI para sostener el frame rate.
+- CI y release automatizado de binarios; instalación con un solo comando.
+- Compilación sin bandeja del sistema con `--no-default-features`.
 
-**Bases de datos**
+**Stack:** Rust · egui · sysinfo · GitHub Actions
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
+### [CQRS-Architecture-Demo](https://github.com/hearty22/CQRS-Architecture-Demo) · monolito modular con CQRS
+API en TypeScript con escritura en PostgreSQL, lectura en MongoDB y eventos por Redis.
+- Patrón outbox para no perder eventos entre el write model y el read model.
+- Separación estricta de commands, queries, worker y contratos compartidos.
 
-**Frontend**
+**Stack:** TypeScript · Express · PostgreSQL · MongoDB · Redis
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+### AsI-Moodle · asistente RAG para Moodle
+Asistente conversacional sobre los manuales y datos de Moodle de un organismo público de Formosa.
+- Búsqueda vectorial con pgvector y caché semántico en Redis (respuestas frecuentes en menos de 50 ms).
+- Agente con herramientas y fallback determinístico; feature flag para volver atrás sin deploy.
+- Métricas en Prometheus y panel de administración propio.
 
-**Herramientas**
+**Stack:** FastAPI · pgvector · Redis · React · Prometheus
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
+*Repositorio privado. Puedo mostrar la arquitectura y el código en una entrevista.*
 
+## Otros proyectos
 
+- [BibliotecaIPF](https://github.com/hearty22/BibliotecaIPF-ReactNative) — app móvil de biblioteca con Expo: catálogo, reservas, lista de espera y recordatorios.
+- [sistema-dockerizado-moodle3.X](https://github.com/hearty22/sistema-dockerizado-moodle3.X) — entorno Docker Compose para Moodle, mapeo de API REST y análisis.
+- [spotify-promo](https://spotify-promo-two.vercel.app) — landing promocional con demo en vivo.
 
+## Stack
 
-<br/>
+| Área | Herramientas |
+|---|---|
+| Lenguajes | TypeScript · JavaScript · Python · Rust |
+| Frontend | React · React Native · Expo · Tailwind CSS |
+| Backend | Node.js · Express · Fastify · FastAPI |
+| Datos | PostgreSQL · MongoDB · Redis · pgvector |
+| Infra & DevOps | Docker · Linux · Git · GitHub Actions · Prometheus |
+| Prácticas | Tests automatizados · CI · migraciones · documentación |
 
-## En qué estoy trabajando
+## Cómo trabajo
 
-- Profundizando en Fastify para el desarrollo de APIs
-- Explorando patrones de RAG y bases de datos vectoriales (pgvector, embeddings)
-- Aprendiendo a estructurar proyectos con Docker
-- Leyendo sobre seguridad básica en aplicaciones web
-- Repasando patrones de diseño aplicados a backend
+- **Antes de refactorizar, tests.** Prefiero un test de integración honesto a mocks que no prueban nada.
+- **CI como puerta.** Lint, tests y build tienen que pasar antes de mergear.
+- **Decisiones documentadas.** Un README que permita levantar el proyecto y explicar lo que no es obvio.
+- **Secretos fuera del repo.** Configuración por variables de entorno y credenciales rotables.
 
-<br/>
+## Ahora
 
-## Estadísticas
+- Construyendo un pipeline **DevSecOps** sobre una app propia: SAST, SBOM, escaneo de imágenes y firmas.
+- Aprendiendo observabilidad de verdad: métricas, SLOs y alertas accionables.
+- Repasando OWASP Top 10 y seguridad de APIs.
 
-## Estadísticas
+## Contacto
 
-**Resumen general**
+Si tenés una búsqueda junior, un proyecto freelance o simplemente querés charlar de desarrollo y DevOps:
 
-<div align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=hearty22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hearty22&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" width="40%" />
-</div>
-<br/>
-
-**Racha de contribuciones**
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=hearty22&theme=tokyonight&hide_border=true" width="60%" />
-</div>
-
-<br/>
-
-**Actividad reciente**
-<div align="center">
-  <img src="https://raw.githubusercontent.com/hearty22/hearty22/output/github-snake.svg" alt="Snake animation" />
-</div>
+**escalantefacundot4c@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) · [Portfolio](https://escalantefacundo-portfolio.netlify.app/)
