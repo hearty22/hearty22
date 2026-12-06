@@ -2,7 +2,7 @@
 
 # Facundo Escalante
 
-**Desarrollador full-stack en formación.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
+**Desarrollador full-stack.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
 
 Formosa, Argentina · Abierto a roles junior, part-time o freelance
 
@@ -14,7 +14,7 @@ Formosa, Argentina · Abierto a roles junior, part-time o freelance
 
 ## Sobre mí
 
-Soy estudiante avanzado de la Tecnicatura Superior en Desarrollo de Software. Construyo aplicaciones full-stack con **TypeScript, React y Node.js**, y también trabajo con **Python/FastAPI** cuando el problema lo pide. Hoy pongo el foco en **mantenibilidad y entrega**: tests, contenedores, pipelines y documentación para que otra persona pueda entender y operar el sistema.
+Soy Técnico Superior en Desarrollo de Software, recién recibido. Construyo aplicaciones full-stack con **TypeScript, React y Node.js**, y también trabajo con **Python/FastAPI** cuando el problema lo pide. Hoy pongo el foco en **mantenibilidad y entrega**: tests, contenedores, pipelines y documentación para que otra persona pueda entender y operar el sistema.
 
 Busco mi primer rol como desarrollador full-stack, en un equipo donde se haga code review y se despliegue seguido. Me interesa especialmente el cruce entre **desarrollo, DevOps y seguridad**.
 
