@@ -87,4 +87,4 @@ Asistente conversacional sobre los manuales y datos de Moodle de un organismo p�
 
 Si tenés una búsqueda junior, un proyecto freelance o simplemente querés charlar de desarrollo y DevOps:
 
-**escalantefacundot4c@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) · [Portfolio](https://escalantefacundo-portfolio.netlify.app/)
+**escalantefacundot4c@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) 
