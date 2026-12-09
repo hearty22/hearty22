@@ -2,107 +2,108 @@
 
 # Facundo Escalante
 
-**Desarrollador full-stack + DevOps.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
+**Full-stack + DevOps Developer.** TypeScript, React and Node.js. I care about how software is delivered and maintained: Docker, CI/CD, observability and security.
 
-Formosa, Argentina · Abierto a roles junior, part-time o freelance · Remoto (UTC-3)
+Formosa, Argentina · Open to junior, part-time or freelance roles · Remote (UTC-3)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
 [![Email](https://img.shields.io/badge/Email-facundoescalante.dev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:facundoescalante.dev@gmail.com)
 
 </div>
 
-## Sobre mí
+## About me
 
-Soy Técnico Superior en Desarrollo de Software, recién recibido. Construyo aplicaciones full-stack con **TypeScript, React y Node.js**, y también trabajo con **Python/FastAPI** cuando el problema lo pide. Hoy pongo el foco en **mantenibilidad y entrega**: tests, contenedores, pipelines y documentación para que otra persona pueda entender y operar el sistema.
+I'm a Software Engineering graduate. I build full-stack applications with **TypeScript, React and Node.js**, and also work with **Python/FastAPI** when the problem calls for it. I focus on maintainability and delivery: tests, containers, pipelines and documentation so someone else can understand and operate the system.
 
-Busco mi primer rol como desarrollador full-stack, en un equipo donde se haga code review y se despliegue seguido. Me interesa especialmente el cruce entre **desarrollo, DevOps y seguridad**.
+I'm looking for my first full-stack role in a team that does code review and deploys often. I'm especially interested in the intersection of **development, DevOps and security**.
 
-## Proyectos destacados
+## Featured projects
 
-### [Deckbound](https://github.com/hearty22/deckbound) · roguelite de póker con leaderboard
-Roguelite de póker donde el mazo es tu vida. Motor determinístico, API y leaderboard con replay server-side.
-- 75 tests del motor y 11 de API; la API reproduce cada run antes de aceptar el puntaje.
-- Tienda, recompensas, descanso y leaderboard con Postgres/Neon y JWT.
-- Deploy en Netlify, Vercel y Neon con CI en GitHub Actions.
-- Demo en vivo: [deckbound-game.netlify.app](https://deckbound-game.netlify.app)
-- [Caso de estudio](https://escalantefacundo-portfolio.netlify.app/proyectos/deckbound)
+### [Deckbound](https://github.com/hearty22/deckbound) · poker roguelite with a leaderboard
+Poker roguelite where your deck is your life. Deterministic engine, API and a leaderboard with server-side replay.
+- 75 engine tests and 11 API tests; the API replays every run before accepting a score.
+- Shop, rewards, rest and leaderboard with Postgres/Neon and JWT.
+- Deployed on Netlify, Vercel and Neon with CI on GitHub Actions.
+- Live demo: [deckbound-game.netlify.app](https://deckbound-game.netlify.app)
+- [Case study](https://escalantefacundo-portfolio.netlify.app/en/proyectos/deckbound)
 
 **Stack:** TypeScript · React · Fastify · PostgreSQL · Neon
 
-### [TechSupportSA](https://github.com/caramelin-n/TechSupportSA_agent) · mesa de ayuda con agente LLM
-API + SPA para gestionar tickets, con autenticación JWT, máquina de estados y un agente que ejecuta acciones con confirmación humana.
-- Más de 130 tests automatizados y migraciones Alembic versionadas.
-- Agente con tool-calling, memoria en PostgreSQL y confirmación obligatoria para acciones que modifican datos.
-- Docker Compose para desarrollo y producción, con nginx y healthchecks.
+### [TechSupportSA](https://github.com/caramelin-n/TechSupportSA_agent) · help desk with an LLM agent
+API + SPA to manage tickets, with JWT authentication, a state machine and an agent that executes actions with human confirmation.
+- My role: ticket logic and agent initialization on the backend; chat and ticket visualization on the frontend.
+- Agent with tool calling, PostgreSQL memory and mandatory confirmation before changing data.
+- 130+ tests, Alembic migrations and Docker Compose with nginx and healthchecks.
 
 **Stack:** FastAPI · React · PostgreSQL · LangChain · Docker
 
-### [ProdReady](https://github.com/hearty22/prodready) · auditor de preparación para producción
-CLI y GitHub Action que revisan un repositorio y devuelven un score con los problemas que impiden publicarlo.
-- 12 reglas de build, documentación, seguridad y operación; 37 tests.
-- Reportes en terminal, Markdown y JSON; comentario automático en pull requests y `fail-under`.
-- Publicado en npm como [`@hearty22/prodready`](https://www.npmjs.com/package/@hearty22/prodready) y usado en su propio CI.
+### [ProdReady](https://github.com/hearty22/prodready) · production-readiness auditor
+CLI and GitHub Action that audit a repository and return a score with the issues preventing release.
+- 12 build, documentation, security and operations rules; 37 tests.
+- Terminal, Markdown and JSON reports; automatic pull request comment and `fail-under`.
+- Published on npm as [`@hearty22/prodready`](https://www.npmjs.com/package/@hearty22/prodready) and used in its own CI.
 
 **Stack:** TypeScript · Node.js · GitHub Actions · npm
 
-### [HiraraMonitor](https://github.com/hearty22/HiraraMonitor) · monitor de sistema nativo en Rust
-Aplicación de escritorio para Linux con CPU, memoria, discos, red, procesos y sensores en tiempo real.
-- Hilo de muestreo separado de la UI para sostener el frame rate.
-- CI y release automatizado de binarios; instalación con un solo comando.
-- Compilación sin bandeja del sistema con `--no-default-features`.
+### [HiraraMonitor](https://github.com/hearty22/HiraraMonitor) · native Linux system monitor in Rust
+Desktop application with CPU, memory, disks, network, processes and sensors in real time.
+- Sampling thread separate from the UI to sustain the frame rate.
+- CI and automated binary releases; one-command install.
+- Build without the system tray using `--no-default-features`.
 
 **Stack:** Rust · egui · sysinfo · GitHub Actions
 
-### [CQRS-Architecture-Demo](https://github.com/hearty22/CQRS-Architecture-Demo) · monolito modular con CQRS
-API en TypeScript con escritura en PostgreSQL, lectura en MongoDB y eventos por Redis.
-- Patrón outbox para no perder eventos entre el write model y el read model.
-- Separación estricta de commands, queries, worker y contratos compartidos.
+### [CQRS-Architecture-Demo](https://github.com/hearty22/CQRS-Architecture-Demo) · modular monolith with CQRS
+TypeScript API with PostgreSQL writes, MongoDB reads and Redis events.
+- Outbox pattern to avoid losing events between the write model and the read model.
+- Strict separation of commands, queries, worker and shared contracts.
 
 **Stack:** TypeScript · Express · PostgreSQL · MongoDB · Redis
 
-### AsI-Moodle · asistente RAG para Moodle
-Asistente conversacional sobre los manuales y datos de Moodle de un organismo público de Formosa.
-- Búsqueda vectorial con pgvector y caché semántico en Redis (respuestas frecuentes en menos de 50 ms).
-- Agente con herramientas y fallback determinístico; feature flag para volver atrás sin deploy.
-- Métricas en Prometheus y panel de administración propio.
+### AsI-Moodle · RAG assistant for Moodle
+Conversational assistant over the manuals and Moodle data of a public organization in Formosa.
+- Vector search with pgvector and semantic cache in Redis (frequent answers under 50 ms).
+- Agent with tools and deterministic fallback; feature flag to roll back without deploying.
+- Prometheus metrics and a custom admin panel.
 
 **Stack:** FastAPI · pgvector · Redis · React · Prometheus
 
-*Repositorio privado. Puedo mostrar la arquitectura y el código en una entrevista.*
+*Private repository. I can walk through the architecture and code in an interview.*
 
-## Otros proyectos
+## Other projects
 
-- [BibliotecaIPF](https://github.com/hearty22/BibliotecaIPF-ReactNative) — app móvil de biblioteca con Expo: catálogo, reservas, lista de espera y recordatorios.
-- [sistema-dockerizado-moodle3.X](https://github.com/hearty22/sistema-dockerizado-moodle3.X) — entorno Docker Compose para Moodle, mapeo de API REST y análisis.
+- [BibliotecaIPF](https://github.com/hearty22/BibliotecaIPF-ReactNative) — mobile library app with Expo: catalog, reservations, waitlist and reminders.
+- [sistema-dockerizado-moodle3.X](https://github.com/hearty22/sistema-dockerizado-moodle3.X) — Docker Compose environment for Moodle, REST API mapping and analysis.
+- [ADK Agent](https://github.com/hearty22/agente-adk-escalante-facundo) — reconnaissance agent with Google ADK and Gemini.
 
 ## Stack
 
-| Área | Herramientas |
+| Area | Tools |
 |---|---|
-| Lenguajes | TypeScript · JavaScript · Python · Rust |
+| Languages | TypeScript · JavaScript · Python · Rust |
 | Frontend | React · React Native · Expo · Tailwind CSS |
 | Backend | Node.js · Express · Fastify · FastAPI |
-| Datos | PostgreSQL · MongoDB · Redis · pgvector |
+| Data | PostgreSQL · MongoDB · Redis · pgvector |
 | Infra & DevOps | Docker · Linux · Git · GitHub Actions · Prometheus |
-| Prácticas | Tests automatizados · CI · migraciones · documentación |
+| Practices | Automated tests · CI · migrations · documentation |
 
-## Cómo trabajo
+## How I work
 
-- **Antes de refactorizar, tests.** Prefiero un test de integración honesto a mocks que no prueban nada.
-- **CI como puerta.** Lint, tests y build tienen que pasar antes de mergear.
-- **Decisiones documentadas.** Un README que permita levantar el proyecto y explicar lo que no es obvio.
-- **Secretos fuera del repo.** Configuración por variables de entorno y credenciales rotables.
+- **Tests before refactors.** I prefer an honest integration test to mocks that prove nothing.
+- **CI as a gate.** Lint, tests and build must pass before merging.
+- **Documented decisions.** A README that lets someone run the project and explains what is not obvious.
+- **Secrets out of the repo.** Environment variables and rotatable credentials.
 
-## Ahora
+## Now
 
-- Manteniendo **Deckbound**, un juego full-stack con leaderboard validado por replay.
-- Construyendo un pipeline **DevSecOps** sobre una app propia: SAST, SBOM, escaneo de imágenes y firmas.
-- Aprendiendo observabilidad de verdad: métricas, SLOs y alertas accionables.
-- Repasando OWASP Top 10 y seguridad de APIs.
+- Maintaining **Deckbound**, a full-stack game with a replay-validated leaderboard.
+- Building a **DevSecOps** pipeline on one of my apps: SAST, SBOM, image scanning and signing.
+- Learning real observability: metrics, SLOs and actionable alerts.
+- Reviewing OWASP Top 10 and API security.
 
-## Contacto
+## Contact
 
-Si tenés una búsqueda junior, un proyecto freelance o simplemente querés charlar de desarrollo y DevOps:
+If you're hiring a junior developer, have a freelance project, or just want to talk about development and DevOps:
 
-**facundoescalante.dev@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) 
+**facundoescalante.dev@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) · [Portfolio](https://escalantefacundo-portfolio.netlify.app/en)
