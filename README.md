@@ -20,6 +20,15 @@ Busco mi primer rol como desarrollador full-stack, en un equipo donde se haga co
 
 ## Proyectos destacados
 
+### [Deckbound](https://github.com/hearty22/deckbound) · roguelite de póker con leaderboard
+Roguelite de póker donde el mazo es tu vida. Motor determinístico, API y leaderboard con replay server-side.
+- 75 tests del motor y 11 de API; la API reproduce cada run antes de aceptar el puntaje.
+- Tienda, recompensas, descanso y leaderboard con Postgres/Neon y JWT.
+- Deploy en Netlify, Vercel y Neon con CI en GitHub Actions.
+- Demo en vivo: [deckbound-game.netlify.app](https://deckbound-game.netlify.app)
+
+**Stack:** TypeScript · React · Fastify · PostgreSQL · Neon
+
 ### [TechSupportSA](https://github.com/caramelin-n/TechSupportSA_agent) · mesa de ayuda con agente LLM
 API + SPA para gestionar tickets, con autenticación JWT, máquina de estados y un agente que ejecuta acciones con confirmación humana.
 - Más de 130 tests automatizados y migraciones Alembic versionadas.
@@ -86,6 +95,7 @@ Asistente conversacional sobre los manuales y datos de Moodle de un organismo p�
 
 ## Ahora
 
+- Manteniendo **Deckbound**, un juego full-stack con leaderboard validado por replay.
 - Construyendo un pipeline **DevSecOps** sobre una app propia: SAST, SBOM, escaneo de imágenes y firmas.
 - Aprendiendo observabilidad de verdad: métricas, SLOs y alertas accionables.
 - Repasando OWASP Top 10 y seguridad de APIs.
