@@ -22,9 +22,9 @@ English: B1 (EF SET, reading B2). I write and read technical documentation comfo
 
 ## Featured projects
 
-### [Deckbound](https://github.com/hearty22/deckbound) · poker roguelite with a leaderboard
-Endless poker roguelite where your deck is your life. Chained acts, procedural three-phase bosses, armor, 3D player-versus-boss stage, deterministic engine and a leaderboard with server-side replay.
-- 97 engine tests and 11 API tests; the API replays route, hands, events, and phases before accepting a score.
+### [Deckbound](https://github.com/hearty22/deckbound) · blackjack roguelite with a leaderboard
+Endless blackjack roguelite where your deck is both your life and your shoe. Hit, stand or double against the dealer, with chained acts, procedural three-phase bosses, armor, a 3D stage, a deterministic engine and a leaderboard with server-side replay.
+- 97 engine tests and 11 API tests; the API replays rounds, decisions, events and phases before accepting a score.
 - 24-card deck, translucent armor cards, shops, rewards, rest, events, and procedural bosses.
 - Leaderboard with Postgres/Neon and JWT.
 - Deployed on Vercel and Neon with CI on GitHub Actions.
