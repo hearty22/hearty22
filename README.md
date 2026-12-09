@@ -6,7 +6,7 @@
 
 Formosa, Argentina · Open to junior, part-time or freelance roles · Remote (UTC-3)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/en)
+[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://escalantefacundo-portfolio.vercel.app/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
 [![Email](https://img.shields.io/badge/Email-facundoescalante.dev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:facundoescalante.dev@gmail.com)
 
@@ -27,9 +27,9 @@ Poker roguelite where your deck is your life. Branching 9-floor map, events, det
 - 91 engine tests and 11 API tests; the API replays route, hands, and events before accepting a score.
 - Shops, rewards, rest, events, and enemies drawn by rank from the seed.
 - Leaderboard with Postgres/Neon and JWT.
-- Deployed on Netlify, Vercel and Neon with CI on GitHub Actions.
-- Live demo: [deckbound-game.netlify.app](https://deckbound-game.netlify.app)
-- [Case study](https://escalantefacundo-portfolio.netlify.app/en/proyectos/deckbound)
+- Deployed on Vercel and Neon with CI on GitHub Actions.
+- Live demo: [deckbound-game.vercel.app](https://deckbound-game.vercel.app)
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/deckbound)
 
 **Stack:** TypeScript · React · Fastify · PostgreSQL · Neon
 
@@ -109,4 +109,4 @@ Conversational assistant over the manuals and Moodle data of a public organizati
 
 If you're hiring a junior developer, have a freelance project, or just want to talk about development and DevOps:
 
-**facundoescalante.dev@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) · [Portfolio](https://escalantefacundo-portfolio.netlify.app/en)
+**facundoescalante.dev@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) · [Portfolio](https://escalantefacundo-portfolio.vercel.app/en)
