@@ -18,6 +18,8 @@ I'm a Software Engineering graduate. I build full-stack applications with **Type
 
 I'm looking for my first full-stack role in a team that does code review and deploys often. I'm especially interested in the intersection of **development, DevOps and security**.
 
+English: B1 (EF SET, reading B2). I write and read technical documentation comfortably; I'm improving listening and speaking.
+
 ## Featured projects
 
 ### [Deckbound](https://github.com/hearty22/deckbound) · poker roguelite with a leaderboard
