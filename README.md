@@ -26,6 +26,7 @@ Roguelite de póker donde el mazo es tu vida. Motor determinístico, API y leade
 - Tienda, recompensas, descanso y leaderboard con Postgres/Neon y JWT.
 - Deploy en Netlify, Vercel y Neon con CI en GitHub Actions.
 - Demo en vivo: [deckbound-game.netlify.app](https://deckbound-game.netlify.app)
+- [Caso de estudio](https://escalantefacundo-portfolio.netlify.app/proyectos/deckbound)
 
 **Stack:** TypeScript · React · Fastify · PostgreSQL · Neon
 
