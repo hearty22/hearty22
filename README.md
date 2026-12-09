@@ -8,7 +8,7 @@ Formosa, Argentina · Abierto a roles junior, part-time o freelance · Remoto (U
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
-[![Email](https://img.shields.io/badge/Email-escalantefacundot4c@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:escalantefacundot4c@gmail.com)
+[![Email](https://img.shields.io/badge/Email-facundoescalante.dev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:facundoescalante.dev@gmail.com)
 
 </div>
 
@@ -94,4 +94,4 @@ Asistente conversacional sobre los manuales y datos de Moodle de un organismo p�
 
 Si tenés una búsqueda junior, un proyecto freelance o simplemente querés charlar de desarrollo y DevOps:
 
-**escalantefacundot4c@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) 
+**facundoescalante.dev@gmail.com** · [LinkedIn](https://linkedin.com/in/facundo-escalante) 
