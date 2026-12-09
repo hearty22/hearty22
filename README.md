@@ -14,7 +14,7 @@ Formosa, Argentina · Open to junior, part-time or freelance roles · Remote (UT
 
 ## About me
 
-I'm a Software Engineering graduate. I build full-stack applications with **TypeScript, React and Node.js**, and also work with **Python/FastAPI** when the problem calls for it. I focus on maintainability and delivery: tests, containers, pipelines and documentation so someone else can understand and operate the system.
+I hold a Higher Technician degree in Multiplatform Software Development (2026). I build full-stack applications with **TypeScript, React and Node.js**, and also work with **Python/FastAPI** when the problem calls for it. I focus on maintainability and delivery: tests, containers, pipelines and documentation so someone else can understand and operate the system.
 
 I'm looking for my first full-stack role in a team that does code review and deploys often. I'm especially interested in the intersection of **development, DevOps and security**.
 
