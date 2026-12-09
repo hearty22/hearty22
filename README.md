@@ -2,9 +2,9 @@
 
 # Facundo Escalante
 
-**Desarrollador full-stack.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
+**Desarrollador full-stack + DevOps.** TypeScript, React y Node.js. Me interesa cada vez más cómo se entrega y se mantiene lo que construyo: Docker, CI/CD, observabilidad y seguridad.
 
-Formosa, Argentina · Abierto a roles junior, part-time o freelance
+Formosa, Argentina · Abierto a roles junior, part-time o freelance · Remoto (UTC-3)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.netlify.app-000000?style=flat-square&logo=netlify&logoColor=white)](https://escalantefacundo-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
@@ -27,6 +27,14 @@ API + SPA para gestionar tickets, con autenticación JWT, máquina de estados y 
 - Docker Compose para desarrollo y producción, con nginx y healthchecks.
 
 **Stack:** FastAPI · React · PostgreSQL · LangChain · Docker
+
+### [ProdReady](https://github.com/hearty22/prodready) · auditor de preparación para producción
+CLI y GitHub Action que revisan un repositorio y devuelven un score con los problemas que impiden publicarlo.
+- 12 reglas de build, documentación, seguridad y operación; 37 tests.
+- Reportes en terminal, Markdown y JSON; comentario automático en pull requests y `fail-under`.
+- Publicado en npm como [`@hearty22/prodready`](https://www.npmjs.com/package/@hearty22/prodready) y usado en su propio CI.
+
+**Stack:** TypeScript · Node.js · GitHub Actions · npm
 
 ### [HiraraMonitor](https://github.com/hearty22/HiraraMonitor) · monitor de sistema nativo en Rust
 Aplicación de escritorio para Linux con CPU, memoria, discos, red, procesos y sensores en tiempo real.
@@ -57,7 +65,6 @@ Asistente conversacional sobre los manuales y datos de Moodle de un organismo p�
 
 - [BibliotecaIPF](https://github.com/hearty22/BibliotecaIPF-ReactNative) — app móvil de biblioteca con Expo: catálogo, reservas, lista de espera y recordatorios.
 - [sistema-dockerizado-moodle3.X](https://github.com/hearty22/sistema-dockerizado-moodle3.X) — entorno Docker Compose para Moodle, mapeo de API REST y análisis.
-- [spotify-promo](https://spotify-promo-two.vercel.app) — landing promocional con demo en vivo.
 
 ## Stack
 
