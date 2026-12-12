@@ -6,7 +6,7 @@
 
 Formosa, Argentina · Open to junior, part-time or freelance roles · Remote (UTC-3)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://escalantefacundo-portfolio.vercel.app/en)
+[![Portfolio](https://img.shields.io/badge/Portfolio-escalantefacundo--portfolio.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://escalantefacundo-portfolio.vercel.app/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Facundo_Escalante-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/facundo-escalante)
 [![Email](https://img.shields.io/badge/Email-facundoescalante.dev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:facundoescalante.dev@gmail.com)
 
@@ -38,6 +38,7 @@ API + SPA to manage tickets, with JWT authentication, a state machine and an age
 - My role: ticket logic and agent initialization on the backend; chat and ticket visualization on the frontend.
 - Agent with tool calling, PostgreSQL memory and mandatory confirmation before changing data.
 - 130+ tests, Alembic migrations and Docker Compose with nginx and healthchecks.
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/techsupportsa)
 
 **Stack:** FastAPI · React · PostgreSQL · LangChain · Docker
 
@@ -46,6 +47,7 @@ CLI and GitHub Action that audit a repository and return a score with the issues
 - 12 build, documentation, security and operations rules; 37 tests.
 - Terminal, Markdown and JSON reports; automatic pull request comment and `fail-under`.
 - Published on npm as [`@hearty22/prodready`](https://www.npmjs.com/package/@hearty22/prodready) and used in its own CI.
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/prodready)
 
 **Stack:** TypeScript · Node.js · GitHub Actions · npm
 
@@ -54,6 +56,7 @@ Desktop application with CPU, memory, disks, network, processes and sensors in r
 - Sampling thread separate from the UI to sustain the frame rate.
 - CI and automated binary releases; one-command install.
 - Build without the system tray using `--no-default-features`.
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/hirara-monitor)
 
 **Stack:** Rust · egui · sysinfo · GitHub Actions
 
@@ -61,6 +64,7 @@ Desktop application with CPU, memory, disks, network, processes and sensors in r
 TypeScript API with PostgreSQL writes, MongoDB reads and Redis events.
 - Outbox pattern to avoid losing events between the write model and the read model.
 - Strict separation of commands, queries, worker and shared contracts.
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/cqrs)
 
 **Stack:** TypeScript · Express · PostgreSQL · MongoDB · Redis
 
@@ -69,6 +73,7 @@ Conversational assistant over the manuals and Moodle data of a public organizati
 - Vector search with pgvector and semantic cache in Redis (frequent answers under 50 ms).
 - Agent with tools and deterministic fallback; feature flag to roll back without deploying.
 - Prometheus metrics and a custom admin panel.
+- [Case study](https://escalantefacundo-portfolio.vercel.app/en/proyectos/asi-moodle)
 
 **Stack:** FastAPI · pgvector · Redis · React · Prometheus
 
